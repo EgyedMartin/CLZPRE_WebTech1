@@ -15,7 +15,7 @@ function ProductList({ products, onEditStart, onDelete }) {
             <th>Terméknév</th>
             <th>Ár (Ft)</th>
             <th>Készlet (db)</th>
-            <th>Műveletek</th> {/* ÚJ OSZLOP */}
+            <th>Műveletek</th>
           </tr>
         </thead>
         <tbody>

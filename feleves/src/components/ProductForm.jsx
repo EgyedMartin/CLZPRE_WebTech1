@@ -40,12 +40,10 @@ function ProductForm({ addProduct }) {
   const [stock, setStock] = useState('');
   const [errors, setErrors] = useState({});
 
-  // Animáció és CSS tulajdonság változtatása jQuery-vel a mount-kor
+
   useEffect(() => {
-    // 1. Animáció: A form címének lassan beúszó/elhalványító effektusa
     $('#form-title').hide().fadeIn(1200); 
 
-    // 2. Elem CSS tulajdonságának változtatása: Gomb árnyék hozzáadása
     $('#submit-button').css({
         'box-shadow': '0 0 10px rgba(76, 175, 80, 0.5)',
         'border-radius': '8px'
@@ -72,7 +70,6 @@ function ProductForm({ addProduct }) {
       setErrors({});
     } else {
       setErrors(formErrors);
-      // Animáció: hiba esetén a form keretének villogtatása
       $('.form-container').css('border', '2px solid red').fadeOut(100).fadeIn(100).fadeOut(100).fadeIn(100, function() {
           $(this).css('border', 'none');
       });

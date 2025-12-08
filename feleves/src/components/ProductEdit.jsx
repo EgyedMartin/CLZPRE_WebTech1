@@ -61,7 +61,7 @@ function ProductEdit({ product, onSave, onCancel }) {
 
   return (
     <div className="container" id="edit-container">
-      <h2>✍️ Termék módosítása (ID: {product.id})</h2> {/* Címsor */}
+      <h2>✍️ Termék módosítása (ID: {product.id})</h2>
       <form onSubmit={handleSubmit}>
         <div>
           <label htmlFor="edit-name">Termék neve:</label>
